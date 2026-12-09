@@ -13,6 +13,7 @@
       event: 'Un événement de puzzle t\'attend sur Puz',
       eventCode: 'Code de l\'événement : ',
       profile: ' t\'invite sur Puz',
+      referral: '🎁 Après l\'installation, touche à nouveau ce lien : 2 mois de Premium offerts pour toi et ton ami (compte créé + 3 puzzles).',
       sub: 'Collection, chronos, classements, échanges entre amis et concours.',
       redirect: 'Redirection vers le store…',
       appStore: 'Télécharger sur l\'App Store',
@@ -26,6 +27,7 @@
       event: 'A puzzle event is waiting for you on Puz',
       eventCode: 'Event code: ',
       profile: ' invites you to Puz',
+      referral: '🎁 After installing, tap this link again: 2 months of Premium free for you and your friend (account created + 3 puzzles).',
       sub: 'Collection, times, rankings, swaps with friends and contests.',
       redirect: 'Taking you to the store…',
       appStore: 'Download on the App Store',
@@ -39,6 +41,7 @@
       event: 'Un evento de puzles te espera en Puz',
       eventCode: 'Código del evento: ',
       profile: ' te invita a Puz',
+      referral: '🎁 Después de instalarla, vuelve a tocar este enlace: 2 meses de Premium gratis para ti y tu amigo (cuenta creada + 3 puzles).',
       sub: 'Colección, tiempos, clasificaciones, intercambios entre amigos y concursos.',
       redirect: 'Redirigiendo a la tienda…',
       appStore: 'Descargar en el App Store',
@@ -52,6 +55,7 @@
       event: 'Um evento de puzzles espera por ti no Puz',
       eventCode: 'Código do evento: ',
       profile: ' convida-te para o Puz',
+      referral: '🎁 Depois de instalar, toca novamente neste link: 2 meses de Premium grátis para ti e para o teu amigo (conta criada + 3 puzzles).',
       sub: 'Coleção, tempos, classificações, trocas entre amigos e concursos.',
       redirect: 'A abrir a loja…',
       appStore: 'Descarregar na App Store',
@@ -137,6 +141,11 @@
   text('title', kind === 'event' ? t.event : kind === 'profile' ? value + t.profile : t.get);
   if (kind === 'event') {
     text('detail', t.eventCode + value);
+    el('detail').style.display = 'block';
+  }
+  // Lien d'invitation (parrainage) : rappeler de retoucher le lien une fois Puz installé.
+  if (kind === 'profile') {
+    text('detail', t.referral);
     el('detail').style.display = 'block';
   }
   text('sub', t.sub);
