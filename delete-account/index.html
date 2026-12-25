@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Puz – Supprimer mon compte · Delete my account</title>
-<meta name="description" content="Supprimer son compte Puz · Delete your Puz account · Eliminar tu cuenta · Eliminar a conta">
+<meta name="description" content="Supprimer son compte Puz · Delete your Puz account · Eliminar tu cuenta · Eliminar a conta · Puz-Konto löschen">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
@@ -43,7 +43,7 @@
 <body>
 <header><a class="home" href="/"><img src="/logo-512.png" alt="" width="32" height="32">Puz</a></header>
 <main>
-<div class="langs"><button type="button" data-lang="fr" aria-pressed="false">Français</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="es" aria-pressed="false">Español</button><button type="button" data-lang="pt" aria-pressed="false">Português</button></div>
+<div class="langs"><button type="button" data-lang="fr" aria-pressed="false">Français</button><button type="button" data-lang="en" aria-pressed="false">English</button><button type="button" data-lang="es" aria-pressed="false">Español</button><button type="button" data-lang="pt" aria-pressed="false">Português</button><button type="button" data-lang="de" aria-pressed="false">Deutsch</button></div>
 <section lang="fr" id="fr">
 <h1>Supprimer ton compte Puz</h1>
 <p>Tu peux supprimer ton compte Puz et les données associées à tout moment, gratuitement.</p>
@@ -100,10 +100,24 @@
 <div class="box"><strong>Subscrição Premium:</strong> eliminar a conta não cancela a subscrição. Cancela-a na App Store (iPhone › Definições › o teu nome › Subscrições) ou no Google Play (Play Store › Pagamentos e subscrições › Subscrições).</div>
 <p>Mais informações: <a href="/pt/#privacy">política de privacidade</a>.</p>
 </section>
+<section lang="de" id="de">
+<h1>Dein Puz-Konto löschen</h1>
+<p>Du kannst dein Puz-Konto und die zugehörigen Daten jederzeit kostenlos löschen.</p>
+<h2>In der App (sofort)</h2>
+<ol><li>Öffne Puz und melde dich an.</li><li>Geh zu <strong>Einstellungen › Konto</strong>.</li><li>Tippe auf <strong>„Mein Konto löschen“</strong> und bestätige.</li></ol><p>Das Löschen erfolgt sofort und endgültig.</p>
+<h2>Ohne die App</h2>
+<p>Schreib an <a href="mailto:puzapp.contact@gmail.com?subject=Mein%20Puz-Konto%20l%C3%B6schen">puzapp.contact@gmail.com</a> <strong>von der E-Mail-Adresse deines Kontos</strong>, mit dem Betreff „Mein Puz-Konto löschen“ und deinem Benutzernamen. Wir löschen das Konto innerhalb von höchstens 30 Tagen und bestätigen es per E-Mail.</p>
+<h2>Gelöschte Daten</h2>
+<ul><li>Dein Konto (E-Mail-Adresse oder Apple- / Google-Kennung), dein Benutzername, dein Land und deine Region</li><li>Deine Sammlung, deine Merkmale, Bewertungen und Verkaufspreise</li><li>Deine Durchgänge, Zeiten und Erfolge</li><li>Deine Freunde, Reservierungen und Benachrichtigungen</li><li>Die Events, die du erstellt hast, deine Anmeldungen und ihre Anhänge</li><li>Deine Nutzungsstatistiken (Nutzungstage, Klicks) und dein Guthaben an Plätzen 🎟️</li></ul>
+<h2>Aufbewahrte Daten</h2>
+<ul><li>Die Puzzles und Schachtelfotos, die du zum gemeinsamen Katalog hinzugefügt hast, bleiben sichtbar, <strong>ohne Verbindung zu dir</strong>.</li><li>Die Apple- / Google-Kaufkennung und die Anzahl bereits genutzter kostenloser öffentlicher Events werden aufbewahrt, damit ein neues Konto mit demselben Abo sie nicht erneut erhält.</li></ul>
+<div class="box"><strong>Premium-Abo:</strong> das Löschen deines Kontos kündigt dein Abo nicht. Kündige es im App Store (iPhone › Einstellungen › dein Name › Abonnements) oder bei Google Play (Play Store › Zahlungen und Abos › Abos).</div>
+<p>Weitere Infos: <a href="/de/#privacy">Datenschutzerklärung</a>.</p>
+</section>
 </main>
 <script>
 (function () {
-  var langs = ['fr', 'en', 'es', 'pt'];
+  var langs = ['fr', 'en', 'es', 'pt', 'de'];
   function show(l) {
     document.documentElement.lang = l;
     langs.forEach(function (x) {

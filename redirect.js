@@ -64,6 +64,20 @@
       notFound: 'Esta página não existe.',
       home: 'Início',
     },
+    de: {
+      get: 'Puz, die App für Puzzle-Fans',
+      event: 'Ein Puzzle-Event wartet in Puz auf dich',
+      eventCode: 'Event-Code: ',
+      profile: ' lädt dich zu Puz ein',
+      referral: '🎁 Tippe nach der Installation noch einmal auf diesen Link: 2 Monate Premium gratis für dich und deinen Freund (Konto erstellt + 3 Puzzles).',
+      sub: 'Sammlung, Zeiten, Ranglisten, Tausch unter Freunden und Wettbewerbe.',
+      redirect: 'Weiterleitung zum Store…',
+      appStore: 'Laden im App Store',
+      play: 'Jetzt bei Google Play',
+      open: 'Schon installiert? In Puz öffnen',
+      notFound: 'Diese Seite existiert nicht.',
+      home: 'Startseite',
+    },
   };
 
   var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
@@ -101,6 +115,7 @@
     en: { pitch: 'Our next puzzle game, in 3D.', soon: 'Soon', get: 'Discover' },
     es: { pitch: 'Nuestro próximo juego de lógica, en 3D.', soon: 'Pronto', get: 'Descubrir' },
     pt: { pitch: 'O nosso próximo jogo de lógica, em 3D.', soon: 'Em breve', get: 'Descobrir' },
+    de: { pitch: 'Unser nächstes Denkspiel, in 3D.', soon: 'Bald', get: 'Entdecken' },
   };
   var promo = document.getElementById('promo');
   if (promo) {
@@ -114,7 +129,7 @@
   }
 
   // Lien vers les conditions légales, dans la langue du visiteur.
-  var LEGAL = { fr: 'Confidentialité et conditions', en: 'Privacy & terms', es: 'Privacidad y condiciones', pt: 'Privacidade e termos' };
+  var LEGAL = { fr: 'Confidentialité et conditions', en: 'Privacy & terms', es: 'Privacidad y condiciones', pt: 'Privacidade e termos', de: 'Datenschutz und Bedingungen' };
   var legalLang = T[lang] ? lang : 'en';
   var legalLink = document.getElementById('legal');
   if (legalLink) {
