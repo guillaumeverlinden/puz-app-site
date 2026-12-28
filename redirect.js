@@ -107,25 +107,22 @@
     appPath = 'u/' + encodeURIComponent(value);
   }
 
-  // Promotion de Merge 3D (pas encore sorti : « Bientôt disponible »).
-  // 👉 À la sortie, remplir ces liens (et les mêmes dans src/lib/crossPromo.ts de l'app).
-  var MERGE3D = { ios: '', android: '' };
+  // Promotion de Merge 3D Factory (sorti) : page de téléchargement unique (App Store ou Google Play).
+  // Même lien dans src/lib/crossPromo.ts de l'app.
+  var MERGE3D_URL = 'https://guillaumeverlinden.github.io/merge3d';
   var PROMO = {
-    fr: { pitch: 'Notre prochain jeu de réflexion, en 3D.', soon: 'Bientôt', get: 'Découvrir' },
-    en: { pitch: 'Our next puzzle game, in 3D.', soon: 'Soon', get: 'Discover' },
-    es: { pitch: 'Nuestro próximo juego de lógica, en 3D.', soon: 'Pronto', get: 'Descubrir' },
-    pt: { pitch: 'O nosso próximo jogo de lógica, em 3D.', soon: 'Em breve', get: 'Descobrir' },
-    de: { pitch: 'Unser nächstes Denkspiel, in 3D.', soon: 'Bald', get: 'Entdecken' },
+    fr: { pitch: 'Fusionne les objets, fais tourner ton usine et grimpe au classement. Gratuit sur iPhone et Android !', get: 'Télécharger' },
+    en: { pitch: 'Merge objects, run your factory and climb the leaderboard. Free on iPhone and Android!', get: 'Download' },
+    es: { pitch: 'Fusiona objetos, haz funcionar tu fábrica y sube en la clasificación. ¡Gratis en iPhone y Android!', get: 'Descargar' },
+    pt: { pitch: 'Junta objetos, põe a tua fábrica a funcionar e sobe na classificação. Grátis no iPhone e Android!', get: 'Descarregar' },
+    de: { pitch: 'Kombiniere Objekte, bring deine Fabrik zum Laufen und steig in der Rangliste auf. Kostenlos für iPhone und Android!', get: 'Laden' },
   };
   var promo = document.getElementById('promo');
   if (promo) {
     var pl = PROMO[lang] || PROMO.en;
-    var uaP = navigator.userAgent || '';
-    var mergeUrl = /Android/i.test(uaP) ? MERGE3D.android : MERGE3D.ios || MERGE3D.android;
     document.getElementById('promo-pitch').textContent = pl.pitch;
-    document.getElementById('promo-soon').textContent = mergeUrl ? pl.get : pl.soon;
-    if (mergeUrl) promo.href = mergeUrl;
-    else promo.addEventListener('click', function (e) { e.preventDefault(); });
+    document.getElementById('promo-soon').textContent = pl.get;
+    promo.href = MERGE3D_URL;
   }
 
   // Lien vers les conditions légales, dans la langue du visiteur.
