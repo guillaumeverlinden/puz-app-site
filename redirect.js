@@ -111,11 +111,11 @@
   // Même lien dans src/lib/crossPromo.ts de l'app.
   var MERGE3D_URL = 'https://guillaumeverlinden.github.io/merge3d';
   var PROMO = {
-    fr: { pitch: 'Fusionne les objets, fais tourner ton usine et grimpe au classement. Gratuit sur iPhone et Android !', get: 'Télécharger' },
-    en: { pitch: 'Merge objects, run your factory and climb the leaderboard. Free on iPhone and Android!', get: 'Download' },
-    es: { pitch: 'Fusiona objetos, haz funcionar tu fábrica y sube en la clasificación. ¡Gratis en iPhone y Android!', get: 'Descargar' },
-    pt: { pitch: 'Junta objetos, põe a tua fábrica a funcionar e sobe na classificação. Grátis no iPhone e Android!', get: 'Descarregar' },
-    de: { pitch: 'Kombiniere Objekte, bring deine Fabrik zum Laufen und steig in der Rangliste auf. Kostenlos für iPhone und Android!', get: 'Laden' },
+    fr: { pitch: 'Fusionne les objets et découvre plus de 5000 niveaux. Gratuit sur iPhone et Android !', get: 'Télécharger' },
+    en: { pitch: 'Merge objects and discover more than 5,000 levels. Free on iPhone and Android!', get: 'Download' },
+    es: { pitch: 'Fusiona objetos y descubre más de 5000 niveles. ¡Gratis en iPhone y Android!', get: 'Descargar' },
+    pt: { pitch: 'Junta objetos e descobre mais de 5000 níveis. Grátis no iPhone e Android!', get: 'Descarregar' },
+    de: { pitch: 'Kombiniere Objekte und entdecke mehr als 5000 Level. Kostenlos für iPhone und Android!', get: 'Laden' },
   };
   var promo = document.getElementById('promo');
   if (promo) {
